@@ -5,8 +5,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Windows](https://img.shields.io/badge/Platform-Windows-blue.svg)](https://www.microsoft.com/windows)
 [![Batch](https://img.shields.io/badge/Language-Batch-brightgreen.svg)](https://en.wikipedia.org/wiki/Batch_file)
-[![Release](https://img.shields.io/badge/Release-v1.0-orange.svg)](https://github.com/yourusername/FavLinksFixer/releases/latest)
-[![Stars](https://img.shields.io/github/stars/yourusername/FavLinksFixer?style=social)](https://github.com/yourusername/FavLinksFixer/stargazers)
+[![Release](https://img.shields.io/badge/Release-v1.0-orange.svg)](https://github.com/ruslanlap/FavLinksFixer/releases/latest)
+[![Stars](https://img.shields.io/github/stars/ruslanlap/FavLinksFixer?style=social)](https://github.com/ruslanlap/FavLinksFixer/stargazers)
 
 > 🔒 Fix integrity level issues with Windows Favorites shortcuts in just one click!
 
