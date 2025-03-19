@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Background shield -->
+  <path d="M100 10 L180 40 L180 90 C180 140 140 180 100 190 C60 180 20 140 20 90 L20 40 Z" fill="#f0f4f8" stroke="#2c5282" stroke-width="4"/>
+  
+  <!-- Link chain icon -->
+  <g transform="translate(50, 50) scale(0.8)">
+    <!-- First chain link -->
+    <path d="M50 30 L70 30 C85 30 85 70 70 70 L50 70 C35 70 35 30 50 30 Z" fill="#4c51bf" stroke="#2c3e50" stroke-width="4" stroke-linejoin="round"/>
+    
+    <!-- Second chain link (perpendicular) -->
+    <path d="M30 50 L30 70 C30 85 70 85 70 70 L70 50 C70 35 30 35 30 50 Z" fill="#3182ce" stroke="#2c3e50" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+  
+  <!-- Integrity level indicator -->
+  <g transform="translate(125, 65)">
+    <circle cx="0" cy="0" r="25" fill="#ebf8ff" stroke="#2c5282" stroke-width="3"/>
+    <text x="0" y="8" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#2b6cb0">M</text>
+  </g>
+  
+  <!-- Command line symbol -->
+  <g transform="translate(60, 130)">
+    <rect x="0" y="0" width="80" height="25" rx="3" ry="3" fill="#2d3748"/>
+    <text x="8" y="17" font-family="Consolas, monospace" font-size="14" fill="#a0aec0">>_</text>
+  </g>
+  
+  <!-- Repair checkmark -->
+  <g transform="translate(145, 130)">
+    <circle cx="0" cy="0" r="15" fill="#c6f6d5"/>
+    <path d="M-7 0 L-2 5 L7 -5" fill="none" stroke="#38a169" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

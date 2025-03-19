@@ -6,12 +6,19 @@
 [![Windows](https://img.shields.io/badge/Platform-Windows-blue.svg)](https://www.microsoft.com/windows)
 [![Batch](https://img.shields.io/badge/Language-Batch-brightgreen.svg)](https://en.wikipedia.org/wiki/Batch_file)
 [![Release](https://img.shields.io/badge/Release-v1.0-orange.svg)](https://github.com/yourusername/FavLinksFixer/releases/latest)
+[![Stars](https://img.shields.io/github/stars/yourusername/FavLinksFixer?style=social)](https://github.com/yourusername/FavLinksFixer/stargazers)
 
 > 🔒 Fix integrity level issues with Windows Favorites shortcuts in just one click!
 
 ## 📋 Overview
 
 FavLinksFixer is a specialized utility that resolves common integrity level issues with `.lnk` shortcut files in Windows Favorites folders. By setting the **Medium Integrity Level (M)** for these files, it prevents permission errors and ensures your browser favorites work correctly.
+
+<p align="center">
+  <img src="assets/weblink_issue.png" alt="Windows Favorites Issue" width="600"/>
+  <br>
+  <em>Example of the issue this tool fixes</em>
+</p>
 
 ## ✨ Features
 
@@ -20,6 +27,7 @@ FavLinksFixer is a specialized utility that resolves common integrity level issu
 - **🛡️ Permission Repair**: Sets the correct Medium Integrity Level for all shortcut files
 - **📊 Detailed Feedback**: Provides clear status updates during operation
 - **⚡ Fast Execution**: Completes the process in seconds
+- **🔧 Multiple Options**: Choose between automatic (all users) or manual (specific path) fixing
 
 ## 🚀 Quick Start
 
@@ -35,12 +43,24 @@ FavLinksFixer is a specialized utility that resolves common integrity level issu
 
 ### Usage
 
+#### Option 1: Automatic Fix (All Users)
+
 1. Right-click on `unlockkkFavorites.bat`
 2. Select **"Run as administrator"**
 3. Wait for the process to complete
 4. Press any key to exit when finished
 
+#### Option 2: Manual Fix (Specific Path)
+
+1. Open `unlockchangeyourname.bat` in a text editor
+2. Replace `[user]` with your Windows username
+3. Replace `[link]` with either `Links` (English) or `Посилання` (Ukrainian)
+4. Save the file and run it as administrator
+5. The script will fix the integrity level for the specified path only
+
 ## 🖥️ How It Works
+
+### unlockkkFavorites.bat
 
 The script performs the following operations:
 
@@ -51,6 +71,15 @@ The script performs the following operations:
    - `C:\Users\[username]\Favorites\Посилання` (Ukrainian)
 4. When a valid folder is found, applies the Medium Integrity Level to all `.lnk` files
 5. Provides feedback for each step of the process
+
+### unlockchangeyourname.bat
+
+This simplified script is designed for users who want to fix a specific path:
+
+1. Sets the console to use UTF-8 encoding
+2. Attempts to change directory to the specified user's Favorites folder
+3. Checks if the path exists and provides an error message if it doesn't
+4. If successful, applies the Medium Integrity Level to all `.lnk` files in that folder only
 
 ## 📋 Sample Output
 
@@ -92,6 +121,19 @@ Contributions are welcome! If you'd like to improve this utility:
 3. Commit your changes (`git commit -m 'Add some amazing feature'`)
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
+
+## ⭐ Support This Project
+
+If you find this tool helpful, please consider:
+
+- **⭐ Starring the repository** on GitHub
+- **☕ Buying me a coffee** to support further development
+
+<p align="center">
+  <a href="https://ruslanlap.github.io/ruslanlap_buymeacoffe/" target="_blank">
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" width="200">
+  </a>
+</p>
 
 ## 📜 License
 
