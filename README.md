@@ -1,6 +1,5 @@
-<img src="assets/integrity-level-fixer-logo.svg" alt="FavLinksFixer Logo" width="120" align="right"/>
+<img src="assets/integrity-level-fixer-logo.svg" alt="FavLinksFixer Logo" width="100" align="right"/>
 
-# FavLinksFixer
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Windows](https://img.shields.io/badge/Platform-Windows-blue.svg)](https://www.microsoft.com/windows)
@@ -8,9 +7,10 @@
 [![Release](https://img.shields.io/badge/Release-v1.0-orange.svg)](https://github.com/ruslanlap/FavLinksFixer/releases/latest)
 [![Stars](https://img.shields.io/github/stars/ruslanlap/FavLinksFixer?style=social)](https://github.com/ruslanlap/FavLinksFixer/stargazers)
 
-> 🔒 Fix integrity level issues with Windows Favorites shortcuts in just one click!
+
 
 ## 📋 Overview
+> 🔒 Fix integrity level issues with Windows Favorites shortcuts in just one click!
 
 FavLinksFixer is a specialized utility that resolves common integrity level issues with `.lnk` shortcut files in Windows Favorites folders. By setting the **Medium Integrity Level (M)** for these files, it prevents permission errors and ensures your browser favorites work correctly.
 
@@ -38,7 +38,7 @@ FavLinksFixer is a specialized utility that resolves common integrity level issu
 
 ### Installation
 
-1. **[⬇️ Download the latest release](https://github.com/yourusername/FavLinksFixer/releases/latest/download/unlockkkFavorites.bat)**
+1. **[⬇️ Download the latest release](https://github.com/ruslanlap/FavLinksFixer/releases/latest/download/unlockkkFavorites.bat)**
 2. Save the file to any location on your computer
 
 ### Usage
